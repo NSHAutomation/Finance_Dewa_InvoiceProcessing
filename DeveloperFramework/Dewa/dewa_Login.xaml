@@ -109,7 +109,7 @@
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="dewa_Login" sap:VirtualizedContainerService.HintSize="1513,2803" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="dewa_Login" sap:VirtualizedContainerService.HintSize="1868,2803" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
